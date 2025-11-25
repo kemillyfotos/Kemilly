@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Online - Kemilly Xavier</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            padding: 0px;
+            background: linear-gradient(to right, rgb(158, 90, 212), rgb(194, 38, 38) );
+        }
+
+        header {
+            background: linear-gradient(to right, rgb(158, 90, 212), rgb(210, 37, 37) );
+            color: rgb(0, 0, 0);
+             text-align: center;
+            padding: 2rem;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+        }
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: rgb(191, 124, 220);
+            padding: 2rem;
+            border-radius: 2rem;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: #000000;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>Kemilly Xavier</h1>
+        <p>Estudande de Desenvolvimento WEB | HTML, CSS, JS e PHP</p>
+
+         <!-- 📌 Data e hora no topo -->
+        <div id="data-hora-topo"></div>
+    </header>
+
+    <main>
+     <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>Estudante de Desenvolvimento Web e fotógrafa iniciante, com experiência em HTML, CSS, JavaScript e formação inicial em Java e PHP. Interesso-me por atuar profissionalmente na área de fotografia.</p>
+     </section>
+
+     <section id="formacao">
+        <h2>Formacao</h2>
+        <ul>
+            <li><strong>Ensino médio Cursando</strong> Escola Estadual Oswaldo Gagliardi(2024 - Atual)</li>
+            <li><strong>Foco em</strong> Fotografia de Paisagem e Retratos🦋</li>
+        </ul>
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos</h2>
+        <ul>
+            <li> <a href="#">Portifólio Pessoal</a>Site com meus projetos e contato</li>
+            <li> <a href="#">Todo List</a>Site com meus projetos e contato</li>
+            <li> <a href="#">Calculadora simples</a> Projeto em javascript</li>
+        </ul>
+    </section>
+
+    <section id="contato">
+<h2>Contato</h2>
+<p><strong>E-mail:</strong>kemillyxavier918@gmail.com</p>
+
+<p><strong>Likedin:</strong> <a href="https://www.linkedin.com/in/kemilly-xavier-912741397/" target="_blank">https://www.linkedin.com/in/kemilly-xavier-912741397/</a></p>
+
+<p><strong>Github: </strong><a href="https://github.com/kemillyfotos" target="_blank">linkedin.com/tvm-dev2015/</a></p>
+    
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/5511970195813" target="_blank">+55 11 97019-5813</a></p>
+
+<p><strong>Instagram: </strong> <a href="https://www.instagram.com/ruivah_cacheada?igsh=cGZ4ZTZ4NGg1dnd0" target="_blank">@ruivah_cacheada</a></p>
+</section>
+    </main>
+
+    <footer>
+        © 2025 Kemilly Xavier - Todos os direitos reservados! <br>
+    </footer>
+
+    <script>
+        function atualizarDataHora() {
+            const agora = new Date();
+            const formatado = agora.toLocaleString("pt-BR", {
+                dateStyle: "full",
+                timeStyle: "medium"
+            });
+
+            document.getElementById("data-hora-topo").textContent = formatado;
+        }
+
+        atualizarDataHora();
+        setInterval(atualizarDataHora, 1000);
+    </script>
+
+</body>
+</html>
